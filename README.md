@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # prayer_time
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# dstp-prayer_time
+>>>>>>> 959742525f5c5b9638055a9afae7fa93ae8c6f1f
